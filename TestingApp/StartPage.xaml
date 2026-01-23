@@ -18,7 +18,7 @@
 
         <Label Grid.Row="0" Content="Тест по предмету &quot;Разработка Веб-приложений&quot;" FontSize="20"/>
         <StackPanel Grid.Row="1" Margin="15, 20, 0, 0">
-            <Label Content="Количество вопросов:" FontSize="14"/>
+            <Label Content="Количество вопросоув:" FontSize="14"/>
             <xctk:IntegerUpDown Value="10" TextAlignment="Center" Watermark="Введите количество вопросов" Width="350" Height="25" HorizontalAlignment="Left" Margin="5,0,0,0"/>
         </StackPanel>
         <Button Grid.Row="2" Content="Начать тест" HorizontalAlignment="Center" VerticalAlignment="Center" Width="350" Height="50" FontSize="20"/>
