@@ -4,3 +4,6 @@
 
 /.vs/ForTRPO/v17
 /TestingApp/.vs/TestingApp/FileContentIndex
+/TestingApp/bin/Debug
+/TestingApp/obj/Debug
+/TestingApp/.vs
