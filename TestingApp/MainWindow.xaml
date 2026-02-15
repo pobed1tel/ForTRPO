@@ -7,5 +7,5 @@
         mc:Ignorable="d"
         Title="Тест по веб-разработке" Height="450" Width="800">
 
-    <Frame x:Name="MainFrame" Source="StartPage.xaml"/>
+    <Frame x:Name="MainFrame" Source="UserInterface/StartPage.xaml" NavigationUIVisibility="Hidden"/>
 </Window>
