@@ -29,8 +29,8 @@
             </Grid.ColumnDefinitions>
 
             <Button Grid.Column="0" MaxWidth="250" MaxHeight="50" Content="← Предыдущий вопрос" Click="Button_Click"/>
-            <Button Grid.Column="1" MaxWidth="250" MaxHeight="50" Content="Завершить тест"/>
-            <Button Grid.Column="2" MaxWidth="250" MaxHeight="50" Content="Следующий вопрос →"/>
+            <Button Grid.Column="1" MaxWidth="250" MaxHeight="50" Content="Завершить тест" Click="Button_Click_2"/>
+            <Button Grid.Column="2" MaxWidth="250" MaxHeight="50" Content="Следующий вопрос →" Click="Button_Click_1"/>
         </Grid>
     </Grid>
 </Page>
